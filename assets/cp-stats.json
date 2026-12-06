@@ -14,18 +14,18 @@
     "username": "iamsiamhossen",
     "ranking": 2110738,
     "solved": 77,
-    "total": 4133,
+    "total": 4137,
     "easy": {
       "s": 50,
-      "t": 978
+      "t": 979
     },
     "medium": {
       "s": 23,
-      "t": 2158
+      "t": 2160
     },
     "hard": {
       "s": 4,
-      "t": 997
+      "t": 998
     }
   }
 }
