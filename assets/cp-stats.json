@@ -12,20 +12,20 @@
   },
   "lc": {
     "username": "iamsiamhossen",
-    "ranking": 2117069,
+    "ranking": 2117875,
     "solved": 77,
-    "total": 4138,
+    "total": 4142,
     "easy": {
       "s": 50,
-      "t": 979
+      "t": 980
     },
     "medium": {
       "s": 23,
-      "t": 2160
+      "t": 2162
     },
     "hard": {
       "s": 4,
-      "t": 999
+      "t": 1000
     }
   }
 }
